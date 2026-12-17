@@ -1,0 +1,8 @@
+NAME                  ID              SIZE      MODIFIED     
+granite4.2:8b         f586c02fdecd    5.3 GB    7 hours ago     
+d3:4b                 2c571f91caf6    5.8 GB    9 days ago      
+nimble:latest         6aa3fde96874    9.5 GB    4 weeks ago     
+gemma4:12b            6114515d63c1    8.0 GB    6 weeks ago     
+translategemma:12b    c2f9a9ca1ec7    8.1 GB    7 weeks ago     
+qwen3.5:9b            56671c2ab938    6.6 GB    2 months ago    
+qwen3:8b              500a1f067a9f    5.2 GB    2 months ago    

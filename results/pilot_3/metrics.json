@@ -1,0 +1,39 @@
+{
+  "all": {
+    "sentences": 3,
+    "empty_predictions": 0,
+    "fidelity": 1.0,
+    "coverage_verifiable": 1.0,
+    "context_diagnostic": 1.0,
+    "coverage_precision_decided": 1.0,
+    "coverage_counts": {
+      "INCONCLUSIVE_V": 0,
+      "TP": 3
+    },
+    "entailment_counts": {
+      "ENTAILED": 3
+    },
+    "context_counts": {
+      "SELF_CONTAINED": 3
+    }
+  },
+  "core": {
+    "sentences": 3,
+    "empty_predictions": 0,
+    "fidelity": 1.0,
+    "coverage_verifiable": 1.0,
+    "context_diagnostic": 1.0,
+    "coverage_precision_decided": 1.0,
+    "coverage_counts": {
+      "INCONCLUSIVE_V": 0,
+      "TP": 3
+    },
+    "entailment_counts": {
+      "ENTAILED": 3
+    },
+    "context_counts": {
+      "SELF_CONTAINED": 3
+    }
+  },
+  "reference_errors": 0
+}
